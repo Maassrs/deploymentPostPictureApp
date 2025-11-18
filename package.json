@@ -1,9 +1,9 @@
 {
   "name": "test",
   "version": "1.0.0",
-  "main": "app-opdracht2.js",
+  "main": "api/app-opdracht2.js",
   "scripts": {
-    "start": "node app-opdracht2.js"
+    "start": "node api/app-opdracht2.js"
   },
   "author": "",
   "license": "ISC",
