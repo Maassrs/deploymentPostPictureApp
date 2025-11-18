@@ -1,0 +1,18 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "main": "app-opdracht2.js",
+  "scripts": {
+    "start": "node app-opdracht2.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-handlebars": "^8.0.3",
+    "multer": "^2.0.2",
+    "uuid": "^13.0.0"
+  }
+}

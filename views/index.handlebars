@@ -1,0 +1,29 @@
+<h1>{{title}}</h1>
+
+<form action="/takeIn" method="POST" enctype="multipart/form-data">
+    <label>Naam:</label>
+    <input type="text" name="naam" required>
+    <label>Beschrijving:</label>
+    <input type="text" name="beschrijving" required>
+    <label>Foto:</label>
+    <input type="file" name="foto" required>
+
+    <button type="submit">Uploaden</button>
+</form>
+
+{{#if lijst}}
+    <h2>Uploads:</h2>
+    <ul>
+        {{#each lijst}}
+            <li>
+                <form action="/delete" method="POST" style="display:inline">
+                    <input type="hidden" name="id" value="{{this.id}}">
+                    <button type="submit">Delete</button>
+                </form>
+                <strong>{{this.naam}}</strong><br>
+                <strong>{{this.beschrijving}}</strong><br>
+                <img src="{{this.foto}}" width="150">
+            </li>
+        {{/each}}
+    </ul>
+{{/if}}
